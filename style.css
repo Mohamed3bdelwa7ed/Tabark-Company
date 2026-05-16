@@ -1806,3 +1806,17 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 @media (max-width: 400px) {
   .prow { grid-template-columns: repeat(2, 1fr); gap: 6px; }
 }
+/* ===== Portrait image on mobile only ===== */
+
+@media (max-width: 640px) {
+  .photo-item.portrait-mobile {
+    grid-row: span 2;  /* تاخد صفين = طويلة */
+    aspect-ratio: 3/4;
+  }
+  
+  .photo-item.portrait-mobile img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
