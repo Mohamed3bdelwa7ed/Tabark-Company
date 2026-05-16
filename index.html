@@ -1,522 +1,786 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="شركة تبارك لمواد البناء والمقاولات العامة – الكويت. نوفر أجود مواد البناء والأدوات الإنشائية بأسعار تنافسية مع التوصيل لجميع مناطق الكويت.">
-  <title>تبارك | لمواد البناء والمقاولات العامة – الكويت</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags --> 
+  <title>تبارك | مواد البناء والمقاولات العامة - الكويت</title>
+  <meta name="description" content="تبارك - شركة رائدة في الكويت تقدم خدمات متكاملة في مواد البناء والمقاولات العامة. نوفر أجود مواد البناء وننفذ مشاريع التشييد بأعلى معايير الجودة." />
+  <meta name="keywords" content="تبارك, مواد البناء, مقاولات, الكويت, أسمنت, حديد, أدوات بناء, سباكة, كهرباء, مقاولات عامة, تشييد, إنشاءات" />
+  <meta name="author" content="شركة تبارك" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tabark-company.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tabark-company.com/" />
+  <meta property="og:title" content="تبارك | مواد البناء والمقاولات العامة - الكويت" />
+  <meta property="og:description" content="تبارك - شركة رائدة في الكويت تقدم خدمات متكاملة في مواد البناء والمقاولات العامة." />
+  <meta property="og:image" content="https://tabark-company.com/og-image.jpg" />
+  <meta property="og:locale" content="ar_KW" />
+  <meta property="og:site_name" content="تبارك" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="تبارك | مواد البناء والمقاولات العامة" />
+  <meta name="twitter:description" content="شركة تبارك الرائدة في مواد البناء والمقاولات العامة بالكويت" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ==================== FLOATING WHATSAPP ==================== -->
-  <a href="https://wa.me/96560967467?text=أهلاً%20بكم%20في%20شركة%20تبارك%2C%20أرغب%20في%20الاستفسار" target="_blank" class="whatsapp-float" aria-label="تواصل معنا عبر واتساب">
-    <i class="fab fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">تواصل معنا</span>
-  </a>
-
-  <!-- ==================== HEADER ==================== -->
-  <header class="transparent">
-    <div class="header-inner">
-
-      <a href="#home" class="logo" aria-label="الصفحة الرئيسية">
-        <div class="logo-icon"><i class="fas fa-hard-hat"></i></div>
-        <div class="logo-text">تبارك <span>|</span> Kuwait</div>
-      </a>
-
-      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
-        <a href="#home"       class="nav-link active">الرئيسية</a>
-        <a href="#about"      class="nav-link">من نحن</a>
-        <a href="#categories" class="nav-link">المنتجات</a>
-        <a href="#garden"     class="nav-link">تنسيق الحدائق</a>
-        <a href="#gallery"    class="nav-link">المعرض</a>
-        <a href="#contact"    class="nav-link nav-cta">تواصل معنا</a>
-      </nav>
-
-      <button id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
-        <i class="fas fa-bars"></i>
-      </button>
-
-    </div>
-
-    <!-- Mobile Menu -->
-    <nav id="mobile-menu" aria-label="القائمة المتنقلة">
-      <a href="#home"       class="nav-link">الرئيسية</a>
-      <a href="#about"      class="nav-link">من نحن</a>
-      <a href="#categories" class="nav-link">المنتجات</a>
-      <a href="#garden"     class="nav-link">تنسيق الحدائق</a>
-      <a href="#gallery"    class="nav-link">المعرض</a>
-      <a href="#contact"    class="nav-link">تواصل معنا</a>
-    </nav>
-  </header>
-
-  <!-- ==================== HERO ==================== -->
-  <section id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-grid-line"></div>
-
-    <div class="hero-content">
-      <span class="hero-badge fade-in">
-        <i class="fas fa-award"></i> الشريك الأمثل لمشاريع البناء في الكويت
-      </span>
-
-      <h1 class="hero-title fade-in fade-in-delay-1">
-        خبرة تبني <span class="accent">الثقة</span><br>
-        جودة تصنع <span class="outline">الفارق</span>
-      </h1>
-
-      <p class="hero-desc fade-in fade-in-delay-2">
-        شركة تبارك للمقاولات العامة ومواد البناء — نوفر أجود البراميل الصناعية، الغالونات، والأدوات الإنشائية بأسعار تنافسية، مع خدمة التوصيل لجميع مناطق الكويت.
-      </p>
-
-      <div class="hero-actions fade-in fade-in-delay-3">
-        <a href="#categories" class="btn-primary">
-          <i class="fas fa-th-large"></i> استعرض المنتجات
-        </a>
-        <a href="#contact" class="btn-outline">
-          <i class="fas fa-phone-alt"></i> تواصل معنا
-        </a>
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <span class="logo-t">ت</span>
+        <div class="preloader-ring"></div>
       </div>
-
-    <div class="hero-scroll-hint" aria-hidden="true">
-      <i class="fas fa-chevron-down"></i>
-    </div>
-  </section>
-
-  <!-- ==================== SERVICES STRIP ==================== -->
-  <div class="services-strip">
-    <div class="container">
-      <div class="service-strip-item fade-in">
-        <div class="service-strip-icon"><i class="fas fa-truck"></i></div>
-        <div class="service-strip-title">توصيل سريع</div>
-        <div class="service-strip-desc">لجميع مناطق الكويت</div>
-      </div>
-      <div class="service-strip-item fade-in fade-in-delay-1">
-        <div class="service-strip-icon"><i class="fas fa-shield-alt"></i></div>
-        <div class="service-strip-title">ضمان الجودة</div>
-        <div class="service-strip-desc">منتجات معتمدة وموثوقة</div>
-      </div>
-      <div class="service-strip-item fade-in fade-in-delay-2">
-        <div class="service-strip-icon"><i class="fas fa-tags"></i></div>
-        <div class="service-strip-title">أسعار تنافسية</div>
-        <div class="service-strip-desc">أفضل قيمة في السوق</div>
-      </div>
-      <div class="service-strip-item fade-in fade-in-delay-3">
-        <div class="service-strip-icon"><i class="fas fa-headset"></i></div>
-        <div class="service-strip-title">دعم فني متخصص</div>
-        <div class="service-strip-desc">فريق مؤهل على مدار الساعة</div>
-      </div>
+      <p class="preloader-text">تبارك</p>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
     </div>
   </div>
 
-  <!-- ==================== ABOUT ==================== -->
-  <section id="about">
-    <div class="container">
-      <div class="about-grid">
+  <!-- ===== LANDING / SELECTION PAGE ===== -->
+  <section id="landing-page" class="landing-page">
+    <div class="landing-bg-overlay"></div>
+    <div class="landing-particles" id="particles"></div>
 
-        <div class="about-image-wrapper fade-in">
-          <img
-            src="Media/about.png" alt="مقر شركة تبارك للمقاولات"  class="about-main-img">
-          <img
-            src="Media/about2.jpeg"
-            alt="أعمال تبارك الإنشائية"
-            class="about-accent-img"
-          >
-          <div class="about-badge-float">
-            <div class="num">5+</div>
-            <div class="lbl">عام خبرة</div>
+    <div class="landing-header">
+      <div class="brand-logo">
+        <div class="brand-icon">
+          <i class="fas fa-building"></i>
+        </div>
+        <span>تبارك</span>
+      </div>
+    </div>
+
+    <div class="landing-content">
+      <div class="landing-title-block">
+        <p class="landing-subtitle">مرحباً بكم في</p>
+        <h1 class="landing-main-title">مجموعة شركات تبارك</h1>
+        <p class="landing-desc">اختر القسم الذي تريد الدخول إليه</p>
+      </div>
+
+      <div class="landing-cards">
+
+        <!-- Store Card -->
+        <div class="landing-card" id="card-store" onclick="enterSection('store')">
+          <div class="card-bg-img store-bg"></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <div class="card-icon-wrap">
+              <i class="fas fa-store"></i>
+            </div>
+            <h2>محل تبارك<br/>لمواد البناء</h2>
+            <p>أجود مواد البناء من أسمنت وحديد وأدوات ومستلزمات</p>
+            <div class="card-cta">
+              <span>استكشف المنتجات</span>
+              <i class="fas fa-arrow-left"></i>
+            </div>
           </div>
+          <div class="card-shine"></div>
         </div>
 
-        <div class="about-content fade-in fade-in-delay-1">
-          <span class="section-label">من نحن</span>
-          <h2 class="section-title">شركة تبارك<br><span>لادوات البناء والمقاولات العامة</span></h2>
-          <p class="about-body">
-           نحن شركة تبارك، شركة كويتية متخصصة في توريد مواد البناء والأصباغ بمختلف أنواعها،
-إلى جانب تقديم خدمات المقاولات العامة وتنسيق وتزيين الحدائق وفق أعلى معايير الجودة والاحترافية.
-          </p>
-          <p class="about-body">
-           منذ تأسيسنا، نحرص على الجمع بين جودة المنتجات ودقة التنفيذ، مع توفير حلول متكاملة وموثوقة،
-لنكون الشريك الأول للمقاولين والمطورين في مختلف المشاريع السكنية والتجارية داخل الكويت.
-          </p>
-
-          <div class="about-features">
-            <div class="feature-item fade-in">
-              <div class="feature-icon"><i class="fas fa-certificate"></i></div>
-              <div class="feature-text">
-                <h5>جودة معتمدة</h5>
-                <p>منتجات مطابقة للمعايير الخليجية</p>
-              </div>
+        <!-- Company Card -->
+        <div class="landing-card" id="card-company" onclick="enterSection('company')">
+          <div class="card-bg-img company-bg"></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <div class="card-icon-wrap">
+              <i class="fas fa-hard-hat"></i>
             </div>
-            <div class="feature-item fade-in fade-in-delay-1">
-              <div class="feature-icon"><i class="fas fa-project-diagram"></i></div>
-              <div class="feature-text">
-                <h5>تنفيذ متكامل</h5>
-                <p>من التوريد حتى التسليم</p>
-              </div>
-            </div>
-            <div class="feature-item fade-in fade-in-delay-2">
-              <div class="feature-icon"><i class="fas fa-handshake"></i></div>
-              <div class="feature-text">
-                <h5>شراكات موثوقة</h5>
-                <p>+200 مورد ومصنّع </p>
-              </div>
-            </div>
-            <div class="feature-item fade-in fade-in-delay-3">
-              <div class="feature-icon"><i class="fas fa-clock"></i></div>
-              <div class="feature-text">
-                <h5>التزام بالمواعيد</h5>
-                <p>توصيل في الوقت المحدد دائمًا</p>
-              </div>
+            <h2>شركة تبارك<br/>للمقاولات العامة</h2>
+            <p>تنفيذ مشاريع البناء والتشييد بأعلى معايير الجودة والاحترافية</p>
+            <div class="card-cta">
+              <span>استكشف الخدمات</span>
+              <i class="fas fa-arrow-left"></i>
             </div>
           </div>
-
-          <a href="#contact" class="btn-primary" style="margin-top: 10px; width: fit-content;">
-            <i class="fas fa-arrow-left"></i> تواصل معنا الآن
-          </a>
+          <div class="card-shine"></div>
         </div>
 
       </div>
+    </div>
+
+    <div class="landing-footer-info">
+      <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>الكويت</span></div>
+      <div class="info-divider"></div>
+      <div class="info-item"><i class="fab fa-whatsapp"></i><span>+965 9607 0700</span></div>
     </div>
   </section>
 
-  <!-- ==================== CATEGORIES / PRODUCTS ==================== -->
-  \<!-- ============================================================
-     TABARAK — Products Section (Standalone Drop-in)
-     RTL Arabic | Image-free cards | 5 categories × 30 items
-     Files: products-section.html  |  products.css  |  products.js
-     ============================================================ -->
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>منتجات تبارك</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="products.css">
-</head>
-<body>
+  <!-- ===== MAIN SITE WRAPPER ===== -->
+  <div id="main-site" class="main-site" style="display:none">
 
-<!-- ==================== PRODUCTS SECTION ==================== -->
-<section id="categories">
-  <div class="container">
-
-    <!-- Section Header -->
-    <div class="section-header fade-in text-center">
-      <span class="section-label">منتجاتنا</span>
-      <h2 class="section-title">تشكيلة واسعة <span>لكل مشاريعكم</span></h2>
-    </div>
-
-    <!-- ===================================================
-         CATEGORY 1 — البراميل الصناعية
-         =================================================== -->
-    <div class="cat-block fade-in" id="cat-drums">
-      <button class="cat-banner" aria-expanded="false" aria-controls="products-drums">
-        <img class="cat-bg" src="Media/drums.png" alt="">
-        <div class="cat-overlay"></div>
-        <div class="cat-banner-inner">
-          <div class="cat-info">
-            <span class="cat-tag">فئة 01</span>
-            <h3 class="cat-title">البراميل الصناعية</h3>
-            <p class="cat-count"><i class="fas fa-box-open"></i> 30 منتجاً متوفراً</p>
-          </div>
-          <div class="cat-toggle-icon"><i class="fas fa-plus"></i></div>
-        </div>
-      </button>
-
-      <div class="cat-products" id="products-drums" hidden>
-        <div class="products-wrap">
-          <!-- Search + Count Bar -->
-          <div class="products-toolbar">
-            <div class="toolbar-count"><span class="count-num">30</span> منتج</div>
-            <div class="toolbar-search">
-              <i class="fas fa-search"></i>
-              <input type="text" class="search-input" placeholder="ابحث في هذه الفئة..." data-category="drums">
-            </div>
-          </div>
-          <!-- Product Grid -->
-          <div class="product-grid" id="grid-drums">
-            <!-- JS renders items here -->
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===================================================
-         CATEGORY 2 — الغالونات والدهانات
-         =================================================== -->
-    <div class="cat-block fade-in" id="cat-paints">
-      <button class="cat-banner" aria-expanded="false" aria-controls="products-paints">
-        <img class="cat-bg" src="Media/Jalons Section.png" alt="">
-        <div class="cat-overlay"></div>
-        <div class="cat-banner-inner">
-          <div class="cat-info">
-            <span class="cat-tag">فئة 02</span>
-            <h3 class="cat-title">الغالونات والدهانات</h3>
-            <p class="cat-count"><i class="fas fa-box-open"></i> 72 منتجاً متوفراً</p>
-          </div>
-          <div class="cat-toggle-icon"><i class="fas fa-plus"></i></div>
-        </div>
-      </button>
-      <div class="cat-products" id="products-paints" hidden>
-        <div class="products-wrap">
-          <div class="products-toolbar">
-            <div class="toolbar-count"><span class="count-num">72</span> منتج</div>
-            <div class="toolbar-search">
-              <i class="fas fa-search"></i>
-              <input type="text" class="search-input" placeholder="ابحث في هذه الفئة..." data-category="paints">
-            </div>
-          </div>
-          <div class="product-grid" id="grid-paints"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===================================================
-         CATEGORY 3 — الأدوات الإنشائية
-         =================================================== -->
-    <div class="cat-block fade-in" id="cat-tools">
-      <button class="cat-banner" aria-expanded="false" aria-controls="products-tools">
-        <img class="cat-bg" src="https://images.unsplash.com/photo-1504148455328-c376907d081c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="">
-        <div class="cat-overlay"></div>
-        <div class="cat-banner-inner">
-          <div class="cat-info">
-            <span class="cat-tag">فئة 03</span>
-            <h3 class="cat-title">الأدوات والمعدات اليومية</h3>
-            <p class="cat-count"><i class="fas fa-box-open"></i> 141 منتجاً متوفراً</p>
-          </div>
-          <div class="cat-toggle-icon"><i class="fas fa-plus"></i></div>
-        </div>
-      </button>
-      <div class="cat-products" id="products-tools" hidden>
-        <div class="products-wrap">
-          <div class="products-toolbar">
-            <div class="toolbar-count"><span class="count-num">141</span> منتج</div>
-            <div class="toolbar-search">
-              <i class="fas fa-search"></i>
-              <input type="text" class="search-input" placeholder="ابحث في هذه الفئة..." data-category="tools">
-            </div>
-          </div>
-          <div class="product-grid" id="grid-tools"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===================================================
-         CATEGORY 4 — مواد البناء
-         =================================================== -->
-    <div class="cat-block fade-in" id="cat-building">
-      <button class="cat-banner" aria-expanded="false" aria-controls="products-building">
-        <img class="cat-bg" src="Media/Buliding.png" alt="">
-        <div class="cat-overlay"></div>
-        <div class="cat-banner-inner">
-          <div class="cat-info">
-            <span class="cat-tag">فئة 04</span>
-            <h3 class="cat-title">مواد البناء والتشطيب</h3>
-            <p class="cat-count"><i class="fas fa-box-open"></i> 33 منتجاً متوفراً</p>
-          </div>
-          <div class="cat-toggle-icon"><i class="fas fa-plus"></i></div>
-        </div>
-      </button>
-      <div class="cat-products" id="products-building" hidden>
-        <div class="products-wrap">
-          <div class="products-toolbar">
-            <div class="toolbar-count"><span class="count-num">33</span> منتج</div>
-            <div class="toolbar-search">
-              <i class="fas fa-search"></i>
-              <input type="text" class="search-input" placeholder="ابحث في هذه الفئة..." data-category="building">
-            </div>
-          </div>
-          <div class="product-grid" id="grid-building"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===================================================
-         CATEGORY 5 — تنسيق الحدائق
-         =================================================== -->
-    <div class="cat-block fade-in" id="cat-garden">
-      <button class="cat-banner" aria-expanded="false" aria-controls="products-garden">
-        <img class="cat-bg" src="Media/Saftey.png" alt="">
-        <div class="cat-overlay"></div>
-        <div class="cat-banner-inner">
-          <div class="cat-info">
-            <span class="cat-tag">فئة 05</span>
-            <h3 class="cat-title">مستلزمات الموقع والسلامة والخدمات</h3>
-            <p class="cat-count"><i class="fas fa-box-open"></i> 82 منتجاً متوفراً</p>
-          </div>
-          <div class="cat-toggle-icon"><i class="fas fa-plus"></i></div>
-        </div>
-      </button>
-      <div class="cat-products" id="products-garden" hidden>
-        <div class="products-wrap">
-          <div class="products-toolbar">
-            <div class="toolbar-count"><span class="count-num">82</span> منتج</div>
-            <div class="toolbar-search">
-              <i class="fas fa-search"></i>
-              <input type="text" class="search-input" placeholder="ابحث في هذه الفئة..." data-category="garden">
-            </div>
-          </div>
-          <div class="product-grid" id="grid-garden"></div>
-        </div>
-      </div>
-    </div>
-
-  </div><!-- /container -->
-</section>
-<!-- ==================== END PRODUCTS SECTION ==================== -->
-
-<script src="products.js"></script>
-</body>
-</html>
-
-  <!-- ==================== GARDEN ==================== -->
-  <section id="garden">
-    <div class="container">
-      <div class="garden-content fade-in">
-        <span class="section-label">خدمة متخصصة</span>
-        <h2 class="section-title">تنسيق وتزيين<br><span style="color:var(--yellow-light)">الحدائق</span></h2>
-        <p class="section-subtitle">
-          نوفر خدمات احترافية لتصميم وتنسيق الحدائق الخارجية والداخلية، مع توريد كافة مستلزمات الري والنباتات والعناصر الزخرفية، لنحوّل فضاءك الأخضر إلى تحفة جمالية تدوم.
-        </p>
-        <div class="garden-features">
-          <div class="garden-feature fade-in">
-            <i class="fas fa-seedling"></i>
-            <span>تصميم وتخطيط الحدائق</span>
-          </div>
-          <div class="garden-feature fade-in fade-in-delay-1">
-            <i class="fas fa-tint"></i>
-            <span>أنظمة ري ذكية وموفرة للمياه</span>
-          </div>
-          <div class="garden-feature fade-in fade-in-delay-2">
-            <i class="fas fa-tree"></i>
-            <span>توريد نباتات وأشجار متنوعة</span>
-          </div>
-          <div class="garden-feature fade-in fade-in-delay-3">
-            <i class="fas fa-star"></i>
-            <span>عناصر زخرفية وإضاءة خارجية</span>
-          </div>
-        </div>
-        <a href="#contact" class="btn-primary">
-          <i class="fas fa-leaf"></i> اطلب عرض سعر
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo" onclick="backToLanding()">
+          <div class="nav-logo-icon"><i class="fas fa-building"></i></div>
+          <span>تبارك</span>
         </a>
-      </div>
-    </div>
-  </section>
 
-  <!-- ==================== GALLERY ==================== -->
-  <section id="gallery">
-    <div class="container">
-      <div class="text-center fade-in" style="margin-bottom: 50px;">
-        <span class="section-label">معرض الصور</span>
-        <h2 class="section-title">أعمالنا تتحدث<br><span>عن نفسها</span></h2>
-        <p class="section-subtitle">صور حقيقية لمنتجاتنا ومشاريعنا المنجزة في الكويت</p>
-      </div>
-      <div class="gallery-grid fade-in">
-        <div class="gallery-item">
-          <img src="Media/gallary1.jpeg" alt="صالة عرض المتجر">
-          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
-        </div>
-        <div class="gallery-item">
-          <img src="Media/garden.jpeg" alt="مشروع إنشائي">
-          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
-        </div>
-        <div class="gallery-item">
-          <img src="Media/gallary2.jpeg" alt="أدوات كهربائية">
-          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
-        </div>
-        <div class="gallery-item">
-          <img src="Media/gallary3.jpeg" alt="قسم الدهانات">
-          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
-        </div>
-        <div class="gallery-item">
-          <img src="Media/gallary4.jpeg" alt="مواد البناء">
-          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CONTACT ==================== -->
-  <section id="contact">
-    <div class="container">
-      <div class="text-center fade-in">
-        <span class="section-label" style="background:rgba(249,115,22,0.15);border-color:rgba(249,115,22,0.3)">تواصل معنا</span>
-        <h2 class="section-title">نحن هنا<br><span>لخدمتكم</span></h2>
-        <p class="section-subtitle">
-          تواصلوا معنا لأي استفسار عن المنتجات أو الأسعار أو الطلبات بالجملة — فريقنا جاهز للرد في أسرع وقت.
-        </p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-info-card fade-in">
-          <div class="contact-info-item">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-            <div class="contact-info-text">
-              <h5>العنوان</h5>
-              <p>شارع المطار، منطقة الري، محافظة العاصمة، الكويت</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-            <div class="contact-info-text">
-              <h5>هاتف</h5>
-              <p dir="ltr">+965 6096 7467</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-            <div class="contact-info-text">
-              <h5>واتساب</h5>
-              <p dir="ltr">+965 6096 7467</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <div class="contact-info-text">
-              <h5>البريد الإلكتروني</h5>
-              <p>info@tabarak-kw.com</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-icon"><i class="fas fa-clock"></i></div>
-            <div class="contact-info-text">
-              <h5>ساعات العمل</h5>
-              <p>السبت–الخميس: 8ص – 9م | الجمعة: 2م – 8م</p>
-            </div>
-          </div>
+        <div class="nav-switcher">
+          <button class="switcher-btn" id="btn-store" onclick="switchSection('store')">
+            <i class="fas fa-store"></i>
+            <span>مواد البناء</span>
+          </button>
+          <button class="switcher-btn" id="btn-company" onclick="switchSection('company')">
+            <i class="fas fa-hard-hat"></i>
+            <span>المقاولات</span>
+          </button>
         </div>
 
-        <div class="map-wrap fade-in fade-in-delay-1">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3482.348907208743!2d47.97742731531232!3d29.37591698188763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDIyJzM0LjMiTiA0N8KwNTgnNDEuMyJF!5e0!3m2!1sen!2skw!4v1700000000000"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="موقع شركة تبارك على الخريطة">
-          </iframe>
+        <div class="nav-links" id="nav-links">
+          <!-- Dynamic nav links injected by JS -->
+        </div>
+
+        <button class="nav-contact-btn" onclick="scrollToContact()">
+          <i class="fab fa-whatsapp"></i>
+          تواصل معنا
+        </button>
+
+        <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-nav-links" id="mobile-nav-links"></div>
+        <div class="mobile-switcher">
+          <button onclick="switchSection('store'); toggleMobileMenu()">
+            <i class="fas fa-store"></i> محل مواد البناء
+          </button>
+          <button onclick="switchSection('company'); toggleMobileMenu()">
+            <i class="fas fa-hard-hat"></i> شركة المقاولات
+          </button>
         </div>
       </div>
-    </div>
-  </section>
+    </nav>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-        <span class="footer-brand">شركة <span>تبارك</span> للمقاولات العامة ومواد البناء — الكويت</span>
-        <nav class="footer-links" aria-label="روابط التذييل">
-          <a href="#home">الرئيسية</a>
-          <a href="#about">من نحن</a>
-          <a href="#categories">المنتجات</a>
-          <a href="#contact">تواصل معنا</a>
-        </nav>
-        <span>&copy; 2024 جميع الحقوق محفوظة</span>
+    <!-- ============================= -->
+    <!--        STORE SECTION          -->
+    <!-- ============================= -->
+    <div id="section-store" class="site-section" style="display:none">
+
+      <!-- Store Hero -->
+      <section class="store-hero hero-section" id="store-home">
+        <div class="hero-bg">
+          <div class="hero-bg-pattern"></div>
+          <div class="hero-bg-gradient"></div>
+        </div>
+        <div class="hero-content container">
+          <div class="hero-badge"><i class="fas fa-star"></i> الأفضل في الكويت</div>
+          <h1 class="hero-title">
+            <span class="line-1">محل تبارك</span>
+            <span class="line-2 accent-text">لمواد البناء</span>
+          </h1>
+          <p class="hero-subtitle">نوفر أجود مواد البناء والأدوات المنزلية بأسعار تنافسية وجودة لا مثيل لها</p>
+          <div class="hero-actions">
+            <a href="#store-products" class="btn-primary" onclick="smoothScroll('store-products')">
+              <i class="fas fa-boxes"></i> تصفح المنتجات
+            </a>
+            <a href="#store-contact" class="btn-outline" onclick="smoothScroll('store-contact')">
+              <i class="fab fa-whatsapp"></i> اتصل بنا
+            </a>
+          </div>
+        </div>
+        <div class="hero-scroll-hint">
+          <div class="scroll-arrow"></div>
+        </div>
+      </section>
+
+      <!-- Store Products -->
+      <section class="products-section section-padding" id="store-products">
+        <div class="container-fluid-products">
+
+          <!-- === CATEGORY: PAINTS === -->
+          <div class="pcat-block">
+            <div class="pcat-label">
+              <span class="pcat-name">الأصباغ</span>
+            </div>
+            <div class="prow">
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/sigma-1mm (1).png" alt="سيجما 1مم" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">سيجما 1مم</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/sigma-2mm (1).png" alt="سيجما 2مم" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">سيجما 2مم</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/sigma-3mm (1).png" alt="سيجما 3مم" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">سيجما 3مم</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="https://images.pexels.com/photos/1006101/pexels-photo-1006101.jpeg?auto=compress&w=600&q=85" alt="الألوان" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">الألوان</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/roller-italian (1).png" alt="رولة إيطالي" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">رولة إيطالي</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/roller-chinese (1).png" alt="رولة صيني" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">رولة صيني</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- === CATEGORY: BUILDING MATERIALS === -->
+          <div class="pcat-block">
+            <div class="pcat-label">
+              <span class="pcat-name">مواد البناء</span>
+            </div>
+            <div class="prow">
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/cement.png" alt="الأسمنت" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">الأسمنت</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/Block brick.png" alt="لاصق طابوق" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">لاصق طابوق</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/Ceramic adhesive.png" alt="لاصق سيراميك" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">لاصق سيراميك</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/Soft bonding material.png" alt="مادة ربط ناعمة" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">مادة ربط ناعمة</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/coarse binding material.png" alt="مادة ربط خشنة" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">مادة ربط خشنة</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/galons.png" alt="جالونات زياتي وناري" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">جالونات زياتي وناري</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/plumbing-mixer (1).png" alt="خلاطات السباكة" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">خلاطات السباكة</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/water-hose.png" alt="هوزات المياه" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">هوزات المياه</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pitem">
+                <div class="pitem-inner">
+                  <img src="Media/saftey (2).png" alt="السفاتي بأنواعها" loading="lazy"/>
+                  <div class="pitem-hover">
+                    <div class="pitem-name">السفاتي بأنواعها</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- More Products Note -->
+          <div class="more-products-note" style="margin:48px 24px 0">
+            <div class="more-products-inner">
+              <i class="fas fa-boxes"></i>
+              <p>وأكثر من <strong>500 منتج</strong> آخر متوفرة في محلنا... تفضل بزيارتنا أو تواصل معنا</p>
+              <a href="#store-contact" class="btn-primary" onclick="smoothScroll('store-contact')">تواصل للاستفسار</a>
+            </div>
+          </div>
+
+          <!-- keep for JS compat -->
+          <div id="products-grid" style="display:none"></div>
+
+        </div>
+      </section>
+
+      <!-- Store Features -->
+      <section class="features-section section-padding bg-dark-alt" id="store-features">
+        <div class="container">
+          <div class="section-header light">
+            <span class="section-tag">لماذا تبارك؟</span>
+            <h2 class="section-title">مميزاتنا التي تجعلنا <span class="accent-text">الأفضل</span></h2>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-medal"></i></div>
+              <h3>جودة مضمونة</h3>
+              <p>نوفر فقط المنتجات التي تجتاز معاييرنا الصارمة للجودة من أفضل الموردين العالميين</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-truck"></i></div>
+              <h3>توصيل سريع</h3>
+              <p>خدمة توصيل موثوقة وسريعة لجميع مناطق الكويت مع ضمان سلامة المواد</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-tags"></i></div>
+              <h3>أسعار تنافسية</h3>
+              <p>نضمن أفضل الأسعار في السوق مع الحفاظ على أعلى مستويات الجودة</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-headset"></i></div>
+              <h3>دعم فني متخصص</h3>
+              <p>فريق متخصص جاهز للإجابة على استفساراتك وتقديم الاستشارات التقنية اللازمة</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Store Location & Contact -->
+      <section class="contact-section section-padding" id="store-contact">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">موقعنا</span>
+            <h2 class="section-title">تفضل بزيارتنا أو <span class="accent-text">تواصل معنا</span></h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-card">
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                  <div>
+                    <h4>موقعنا</h4>
+                    <p>الكويت - محل تبارك لمواد البناء</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                  <div>
+                    <h4>واتساب</h4>
+                    <a href="https://wa.me/96596070700" target="_blank">+965 9607 0700</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                  <div>
+                    <h4>أوقات العمل</h4>
+                    <p>السبت - الخميس: 8 صباحاً - 9 مساءً</p>
+                  </div>
+                </div>
+                <a href="https://wa.me/96596070700" target="_blank" class="whatsapp-btn-big">
+                  <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+                </a>
+              </div>
+            </div>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2211.8!2d47.974994!3d29.2975605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf9b0076d47587%3A0xc4b6e1449990fee0!2z2LTYp9ix2Jog2KrYqNin2LHZgyDZhNmI2KfarbZZhSDYp9mE2LnYp9im2YTYqSDZidinZtiu2KfYryDYp9mE2KjZhtin2KA!5e0!3m2!1sar!2skw!4v1713456789!5m2!1sar!2skw"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="موقع محل تبارك">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /section-store -->
+
+    <!-- ============================= -->
+    <!--      COMPANY SECTION          -->
+    <!-- ============================= -->
+    <div id="section-company" class="site-section" style="display:none">
+
+      <!-- Company Hero -->
+      <section class="company-hero hero-section" id="company-home">
+        <div class="hero-bg company-hero-bg">
+          <div class="hero-bg-pattern"></div>
+          <div class="hero-bg-gradient company-gradient"></div>
+        </div>
+        <div class="hero-content container">
+          <div class="hero-badge"><i class="fas fa-award"></i> موثوقون منذ 2009</div>
+          <h1 class="hero-title">
+            <span class="line-1">شركة تبارك</span>
+            <span class="line-2 accent-text">للمقاولات العامة</span>
+          </h1>
+          <p class="hero-subtitle">نبني المستقبل بأيدٍ متمرسة وخبرة تمتد لأكثر من 5 عاماً في مشاريع التشييد والبناء</p>
+          <div class="hero-actions">
+            <a href="#company-garden" class="btn-primary" onclick="smoothScroll('company-garden')">
+              <i class="fas fa-leaf"></i> خدماتنا
+            </a>
+            <a href="#company-contact" class="btn-outline" onclick="smoothScroll('company-contact')">
+              <i class="fas fa-phone"></i> استشارة مجانية
+            </a>
+          </div>
+        </div>
+        <div class="hero-scroll-hint"><div class="scroll-arrow"></div></div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section section-padding" id="company-about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-visual">
+              <div class="about-img-frame">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=80" alt="عن شركة تبارك للمقاولات" loading="lazy" />
+                <div class="about-img-deco"></div>
+              </div>
+              <div class="about-badge-float">
+                <span class="badge-num">5+</span>
+                <span class="badge-text">سنة خبرة</span>
+              </div>
+            </div>
+            <div class="about-text">
+              <span class="section-tag">من نحن</span>
+              <h2 class="section-title">شركة تبارك<br/><span class="accent-text">للمقاولات العامة</span></h2>
+              <p class="about-lead">شركة تبارك للمقاولات العامة هي إحدى الشركات الرائدة في قطاع البناء والتشييد بدولة الكويت، تأسست على أسس راسخة من الجودة والأمانة والالتزام بالمواعيد.</p>
+              <p>نمتلك كوادر بشرية مدربة وخبيرة في تنفيذ أشمل مشاريع البناء السكنية والتجارية والصناعية، مع الالتزام بأعلى معايير السلامة والجودة المعتمدة دولياً.</p>
+              <div class="about-points">
+                <div class="about-point"><i class="fas fa-check-circle"></i><span>مرخصون ومعتمدون رسمياً</span></div>
+                <div class="about-point"><i class="fas fa-check-circle"></i><span>فريق هندسي متخصص</span></div>
+                <div class="about-point"><i class="fas fa-check-circle"></i><span>التزام تام بالجدول الزمني</span></div>
+                <div class="about-point"><i class="fas fa-check-circle"></i><span>ضمان على جميع الأعمال</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Garden Section — Parallax Background -->
+      <section class="gallery-section section-padding parallax-section" id="company-garden" data-parallax-img="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80">
+        <div class="parallax-bg" id="garden-parallax-bg"></div>
+        <div class="parallax-overlay"></div>
+        <div class="container" style="position:relative;z-index:2;">
+          <div class="section-header light">
+            <span class="section-tag">خدماتنا</span>
+            <h2 class="section-title">تزيين <span class="accent-text">الحدائق</span></h2>
+            <p class="section-desc">نحوّل حديقتك إلى جنة خضراء تنبض بالحياة — من التصميم إلى التنفيذ الكامل بأيدٍ متخصصة ولمسة فنية راقية</p>
+          </div>
+          <div class="gallery-features-row">
+            <div class="gallery-feature"><i class="fas fa-seedling"></i><span>تصميم المساحات الخضراء</span></div>
+            <div class="gallery-feature"><i class="fas fa-tint"></i><span>شبكات ري أوتوماتيكية</span></div>
+            <div class="gallery-feature"><i class="fas fa-tree"></i><span>زراعة الأشجار والنباتات</span></div>
+            <div class="gallery-feature"><i class="fas fa-water"></i><span>نوافير وبرك مائية</span></div>
+            <div class="gallery-feature"><i class="fas fa-lightbulb"></i><span>إضاءة حدائق خارجية</span></div>
+            <div class="gallery-feature"><i class="fas fa-cut"></i><span>صيانة وتقليم دورية</span></div>
+          </div>
+          <div class="photo-gallery no-hover-gallery">
+            <div class="photo-item tall">
+              <img src="Media/garden5.jpeg" alt="حديقة فاخرة" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden2.jpeg" alt="حديقة زهور" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden3.jpeg" alt="نافورة" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden4.jpeg" alt="أشجار" loading="lazy"/>
+            </div>
+            <div class="photo-item wide">
+              <img src="Media/garden1.png"حديقة طبيعية" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden6.jpeg" alt="إضاءة حديقة" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden7.jpeg" alt="ري أوتوماتيك" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="Media/garden8.jpeg" alt="تنسيق نباتات" loading="lazy"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Decor Section — Parallax Background -->
+      <section class="gallery-section section-padding parallax-section" id="company-decor" data-parallax-img="media/garden.jepg">
+        <div class="parallax-bgg" id="decor-parallax-bg"></div>
+        <div class="parallax-overlay parallax-overlay-light"></div>
+        <div class="container" style="position:relative;z-index:2;">
+          <div class="section-header light">
+            <span class="section-tag">خدماتنا</span>
+            <h2 class="section-title">ديكورات <span class="accent-text">المنازل</span></h2>
+            <p class="section-desc">نصمم مساحات داخلية تعكس شخصيتك وتجمع بين الجمال والوظيفة — من الجدران إلى السقف إلى كل تفصيلة صغيرة</p>
+          </div>
+          <div class="gallery-features-row">
+            <div class="gallery-feature gold"><i class="fas fa-couch"></i><span>تصميم داخلي متكامل</span></div>
+            <div class="gallery-feature gold"><i class="fas fa-paint-brush"></i><span>دهانات ولوحات ديكورية</span></div>
+            <div class="gallery-feature gold"><i class="fas fa-border-all"></i><span>أسقف جبسية وجبس بورد</span></div>
+            <div class="gallery-feature gold"><i class="fas fa-ruler-combined"></i><span>تصميم المطابخ والحمامات</span></div>
+            <div class="gallery-feature gold"><i class="fas fa-th-large"></i><span>أرضيات وبلاط راقي</span></div>
+            <div class="gallery-feature gold"><i class="fas fa-lightbulb"></i><span>إضاءة ديكورية داخلية</span></div>
+          </div>
+          <div class="photo-gallery decor-gallery no-hover-gallery">
+            <div class="photo-item wide">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="غرفة معيشة" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=600&q=80" alt="ديكور داخلي" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="غرفة نوم" loading="lazy"/>
+            </div>
+            <div class="photo-item tall">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="مطبخ حديث" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=80" alt="حمام" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="مكتب" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600&q=80" alt="سقف جبس" loading="lazy"/>
+            </div>
+            <div class="photo-item">
+              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80" alt="إضاءة ديكورية" loading="lazy"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section class="why-us-section section-padding bg-accent-dark" id="company-why">
+        <div class="container">
+          <div class="section-header light">
+            <span class="section-tag">لماذا تختارنا</span>
+            <h2 class="section-title">ما يميز <span class="accent-text">تبارك</span> عن غيرها</h2>
+          </div>
+          <div class="why-us-grid">
+            <div class="why-item">
+              <div class="why-num">01</div>
+              <div class="why-content">
+                <h3>خبرة أكثر من 5 عاماً</h3>
+                <p>خبرة واسعة ومتراكمة في مجال البناء والمقاولات تجعلنا الخيار الأمثل</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">02</div>
+              <div class="why-content">
+                <h3>فريق هندسي متكامل</h3>
+                <p>مهندسون ومعماريون وفنيون متخصصون يعملون بتناسق تام لتحقيق رؤيتك</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">03</div>
+              <div class="why-content">
+                <h3>جودة لا تقبل المساومة</h3>
+                <p>نستخدم أفضل المواد ونطبق أدق معايير الجودة في كل مرحلة من مراحل البناء</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">04</div>
+              <div class="why-content">
+                <h3>الالتزام بالمواعيد</h3>
+                <p>نلتزم بتسليم المشاريع في الوقت المحدد دون تأخير مع الحفاظ على الجودة</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">05</div>
+              <div class="why-content">
+                <h3>ضمان شامل على الأعمال</h3>
+                <p>نقدم ضماناً شاملاً على جميع الأعمال المنجزة لضمان راحة بالك</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">06</div>
+              <div class="why-content">
+                <h3>أسعار شفافة وعادلة</h3>
+                <p>نقدم عروض أسعار تفصيلية وشفافة بدون تكاليف مخفية أو مفاجآت لاحقة</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Company Contact -->
+      <section class="contact-section section-padding" id="company-contact">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">اتصل بنا</span>
+            <h2 class="section-title">احصل على <span class="accent-text">استشارة مجانية</span></h2>
+            <p class="section-desc">فريقنا الهندسي جاهز للإجابة على جميع استفساراتك</p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-card">
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                  <div>
+                    <h4>مقرنا</h4>
+                    <p>الكويت - شركة تبارك للمقاولات العامة</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                  <div>
+                    <h4>واتساب / هاتف</h4>
+                    <a href="https://wa.me/96596070700" target="_blank">+965 9607 0700</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                  <div>
+                    <h4>أوقات العمل</h4>
+                    <p>السبت - الخميس: 8 صباحاً - 6 مساءً</p>
+                  </div>
+                </div>
+                <a href="https://wa.me/96596070700?text=السلام عليكم، أرغب في الاستفسار عن خدمات المقاولات" target="_blank" class="whatsapp-btn-big">
+                  <i class="fab fa-whatsapp"></i> احصل على استشارة مجانية
+                </a>
+              </div>
+            </div>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2211.8!2d47.974994!3d29.2975605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf9b0076d47587%3A0xc4b6e1449990fee0!2z2LTYp9ix2Jog2KrYqNin2LHZgyDZhNmI2KfarbZZhSDYp9mE2LnYp9im2YTYqSDZidinZtiu2KfYryDYp9mE2KjZhtip2KA!5e0!3m2!1sar!2skw!4v1713456789!5m2!1sar!2skw"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="موقع شركة تبارك">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /section-company -->
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="nav-logo-icon"><i class="fas fa-building"></i></div>
+              <span>تبارك</span>
+            </div>
+            <p>مجموعة شركات تبارك - الرائدة في مواد البناء والمقاولات العامة بالكويت</p>
+            <div class="footer-social">
+              <a href="https://wa.me/96596070700" target="_blank" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>محل مواد البناء</h4>
+            <ul>
+              <li><a href="#" onclick="switchSection('store'); smoothScroll('store-home')">الرئيسية</a></li>
+              <li><a href="#" onclick="switchSection('store'); smoothScroll('store-products')">المنتجات</a></li>
+              <li><a href="#" onclick="switchSection('store'); smoothScroll('store-contact')">الموقع</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>شركة المقاولات</h4>
+            <ul>
+              <li><a href="#" onclick="switchSection('company'); smoothScroll('company-about')">من نحن</a></li>
+              <li><a href="#" onclick="switchSection('company'); smoothScroll('company-garden')">تزيين الحدائق</a></li>
+              <li><a href="#" onclick="switchSection('company'); smoothScroll('company-decor')">ديكورات المنازل</a></li>
+              <li><a href="#" onclick="switchSection('company'); smoothScroll('company-contact')">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4>تواصل معنا</h4>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/96596070700">+965 9607 0700</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>الكويت</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 مجموعة شركات تبارك - جميع الحقوق محفوظة</p>
+          <button class="back-to-landing-btn" onclick="backToLanding()">
+            <i class="fas fa-th-large"></i> الصفحة الرئيسية
+          </button>
+        </div>
       </div>
-    </div>
-  </footer>
+    </footer>
+
+  </div><!-- /main-site -->
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/96596070700" class="whatsapp-float" target="_blank" aria-label="تواصل عبر واتساب" id="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">تواصل معنا</span>
+    <div class="wa-pulse"></div>
+  </a>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="أعلى الصفحة">
+    <i class="fas fa-chevron-up"></i>
+  </button>
 
   <script src="script.js"></script>
 </body>
